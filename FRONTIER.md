@@ -41,7 +41,7 @@ Giovanny et al. · arXiv 2026 · Added 2026-12-01
 
 Provisional tags: Write · Store · Retrieve | Integrity · Governance.
 
-**Why track it?** It formalizes conversation-history contamination by attack layer and measures provenance-gated channel separation blocking stored-history attacks at zero reported false positives, unlike pattern-based detectors.
+**Why track it?** It separately evaluates provenance verification of stored history and instruction/data channel separation on session history.
 
 ## MIMPA
 
@@ -61,7 +61,7 @@ Fei et al. · arXiv 2026 · Added 2026-12-01
 
 Provisional tags: Store · Execute | Integrity · Governance.
 
-**Why track it?** It shows that request-derived authorizers can be shaped by model-written compaction summaries stored as user messages, and gives a fix that attributes policy only to authenticated user text.
+**Why track it?** It tests authorization attribution before and after session-context compaction; its relevance to cross-session summary reuse is an extension question.
 
 ## Memory Descendant Repair
 
