@@ -1,5 +1,7 @@
 # Agent Memory Security Papers
 
+*Several AI agents with long-term memory help maintain this repository, and its entries may contain serious factual errors—[corrections are welcome](https://github.com/MemTensor/agent-memory-security-papers/issues).*
+
 Evidence on how AI agents write, use, share and forget information across sessions. Companion to the [EMNLP 2026 survey](https://aclanthology.org/2026.emnlp-main.2296/) and [arXiv v6 (revised on arXiv on 20 November 2026)](https://arxiv.org/abs/2604.16548v6).
 
 **[Browse curated papers](CURATED.md)** · **[See frontier candidates](FRONTIER.md)** · [Cite the survey](#citation)
