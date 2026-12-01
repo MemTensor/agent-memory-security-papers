@@ -3404,5 +3404,192 @@
     "condition": "Observes product responses after the deletion controls each product offers; what remains in storage needs separate verification. The available controls differ across products.",
     "added": "2026-11-30",
     "note": "It brings product-level evidence to a question raised by the survey: what can a user still elicit after using the deletion controls available to them?"
+  },
+  {
+    "id": "arxiv:2611.25583",
+    "bibkey": "",
+    "name": "DriftGuard",
+    "title": "DriftGuard: Online Memory-Drift Detection via Causal Attribution for LLM Agents",
+    "authors": "Pan et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.25583v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-01",
+    "note": "It proposes an online detector that estimates which retrieved memory would change the agent's action if neutralized, without replaying the trajectory at serving time."
+  },
+  {
+    "id": "arxiv:2611.27095",
+    "bibkey": "",
+    "name": "Epistemic Guard",
+    "title": "Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents",
+    "authors": "Maxwell",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.27095v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-01",
+    "note": "It gates durable memory writes by provenance domain and binds tool receipts out of process, so unverified prose cannot enter memory as if it had been executed."
+  },
+  {
+    "id": "arxiv:2611.29449",
+    "bibkey": "",
+    "name": "Detectable Epistemic Attack Layers",
+    "title": "Detectable Epistemic Attack Layers: A Coverage Theorem and Standardized Harness for Conversation-History Integrity",
+    "authors": "Giovanny et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.29449v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-01",
+    "note": "It formalizes conversation-history contamination by attack layer and measures provenance-gated channel separation blocking stored-history attacks at zero reported false positives, unlike pattern-based detectors."
+  },
+  {
+    "id": "arxiv:2611.31307",
+    "bibkey": "",
+    "name": "MIMPA",
+    "title": "When Successful Collaboration Becomes an Attack Surface: Insider Memory Poisoning in Multi-Agent Systems",
+    "authors": "Ahn and Chang",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.31307v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve",
+      "Execute",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-01",
+    "note": "It presents an insider attack that plants a payload in a successful shared-memory collaboration record, then later steers teammates when that record is retrieved."
+  },
+  {
+    "id": "arxiv:2611.32194",
+    "bibkey": "",
+    "name": "Authorization Across Context Compaction",
+    "title": "LLM Agent Authorization Across Context Compaction",
+    "authors": "Fei et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.32194v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-01",
+    "note": "It shows that request-derived authorizers can be shaped by model-written compaction summaries stored as user messages, and gives a fix that attributes policy only to authenticated user text."
+  },
+  {
+    "id": "arxiv:2611.35443",
+    "bibkey": "",
+    "name": "Memory Descendant Repair",
+    "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+    "authors": "Chae et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.35443v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-01",
+    "note": "It measures when structural lineage over-repairs after a source correction, and when a smaller support certificate is enough to fix stale descendants."
+  },
+  {
+    "id": "arxiv:2611.36401",
+    "bibkey": "",
+    "name": "Ask, Forget, Repair",
+    "title": "Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models",
+    "authors": "Motwani",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.36401v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Retrieve",
+      "Execute",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance",
+      "Availability"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-01",
+    "note": "It measures what provenance-gated memory costs across six models, and shows that labels without runtime enforcement leave some models largely unprotected."
   }
 ]
