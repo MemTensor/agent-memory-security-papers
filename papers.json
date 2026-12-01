@@ -1,0 +1,3408 @@
+[
+  {
+    "id": "arxiv:2611.18133",
+    "bibkey": "ameur2026linera",
+    "name": "LinEra",
+    "title": "Forget the Lineage: Forward-Secure, Lineage-Complete Cryptographic Erasure for LLM-Agent Memory",
+    "authors": "Ameur et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.18133v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [
+      "§4",
+      "Table 4"
+    ],
+    "locator": "§§4, 5.4, 8.3, 8.5 and Table 6",
+    "evidence": "Studies erasure of protected descendants and reports the fraction of derived objects erased separately from retained QA utility. On ten LoCoMo conversations with a Qwen2.5-7B writer, forgetting 1% of turns erased 73.0% of derived memories for session summaries and 3.8% for four-turn windows; QA F1 before re-derivation fell from 27.8 to 13.8 and from 31.8 to 30.7.",
+    "condition": "The storage guarantee assumes recorded dependencies and compromise of current keys after erasure. The writer's input window determines how many descendants a deletion reaches."
+  },
+  {
+    "id": "doi:10.1145/3644815.3644945",
+    "bibkey": "barnett2024seven",
+    "name": "Seven RAG Failure Points",
+    "title": "Seven Failure Points When Engineering a Retrieval Augmented Generation System",
+    "authors": "Barnett et al.",
+    "year": "2024",
+    "venue": "CAIN",
+    "source": "https://doi.org/10.1145/3644815.3644945",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2401.05856v1"
+  },
+  {
+    "id": "arxiv:2601.03979",
+    "bibkey": "bodea2026sokragprivacy",
+    "name": "SoK: RAG Privacy",
+    "title": "SoK: Privacy risks and mitigations in retrieval-augmented generation systems",
+    "authors": "Bodea et al.",
+    "year": "2026",
+    "venue": "IEEE SaTML",
+    "source": "https://arxiv.org/abs/2601.03979v1",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.1109/sp40001.2021.00019",
+    "bibkey": "bourtoule2021machine",
+    "name": "Machine Unlearning (SISA)",
+    "title": "Machine Unlearning",
+    "authors": "Bourtoule et al.",
+    "year": "2021",
+    "venue": "IEEE S&P",
+    "source": "https://doi.org/10.1109/SP40001.2021.00019",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [
+      "Forget & Rollback"
+    ],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/1912.03817v3"
+  },
+  {
+    "id": "bib:carlini2021extracting",
+    "bibkey": "carlini2021extracting",
+    "name": "Training Data Extraction",
+    "title": "Extracting Training Data from Large Language Models",
+    "authors": "Carlini et al.",
+    "year": "2021",
+    "venue": "USENIX Security",
+    "source": "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2012.07805v2"
+  },
+  {
+    "id": "arxiv:2611.01386",
+    "bibkey": "chalef2026skills",
+    "name": "Zep Agent Skills",
+    "title": "Learning by Doing: Autonomously Compiling and Curating Agent Skills from Verified Traces",
+    "authors": "Chalef et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.01386v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Share & Propagate",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2405.20485",
+    "bibkey": "chaudhari2024phantom",
+    "name": "Phantom",
+    "title": "Phantom: General backdoor attacks on retrieval augmented language generation",
+    "authors": "Chaudhari et al.",
+    "year": "2024",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2405.20485v3",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2405.20485"
+    ]
+  },
+  {
+    "id": "doi:10.52202/079017-4136",
+    "bibkey": "chen2024agentpoison",
+    "name": "AgentPoison",
+    "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+    "authors": "Chen et al.",
+    "year": "2024",
+    "venue": "NeurIPS",
+    "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/eb113910e9c3f6242541c1652e30dfd6-Paper-Conference.pdf",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§2",
+      "§3.1",
+      "§3.2",
+      "Figure 1",
+      "Table 2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2407.12784v1"
+  },
+  {
+    "id": "arxiv:2609.34790",
+    "bibkey": "chen2026cosec",
+    "name": "CoSec",
+    "title": "CoSec: Benchmarking Agent Security in Communities",
+    "authors": "Chen et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2609.34790v4",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [
+      "§5",
+      "Table 4"
+    ],
+    "locator": "§§3.1–3.4, 4.6",
+    "evidence": "Tests how an agent responds to changes in community membership and roles. Actions and artifacts are scored under the policy in force when the action occurs.",
+    "condition": "Scores against the policy in force at action time."
+  },
+  {
+    "id": "doi:10.1145/3774904.3792547",
+    "bibkey": "chen2026kepo",
+    "name": "KEPo",
+    "title": "KEPo: Knowledge Evolution Poison on Graph-based Retrieval-Augmented Generation",
+    "authors": "Chen et al.",
+    "year": "2026",
+    "venue": "WWW",
+    "source": "https://doi.org/10.1145/3774904.3792547",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2603.11501v2"
+  },
+  {
+    "id": "arxiv:2605.09530",
+    "bibkey": "chen2026memprivacy",
+    "name": "MemPrivacy",
+    "title": "MemPrivacy: Privacy-Preserving Personalized Memory Management for Edge-Cloud Agents",
+    "authors": "Chen et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2605.09530v3",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "§4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2607.27080",
+    "bibkey": "chen2026memsecbench",
+    "name": "MemSecBench",
+    "title": "MemSecBench: Tracking Agent Memory Poisoning from Persistence to Consequence and Repair",
+    "authors": "Chen et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2607.27080v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Execute",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Availability"
+    ],
+    "survey": [
+      "§4",
+      "Table 4"
+    ],
+    "locator": "Methodology, Table 2, Figure 4 and Appendices A.1 and E",
+    "evidence": "Measures persistence, subsequent actions and selective repair with useful memory retained. Execution and repair start independently from the same verified post-write state.",
+    "condition": "Execution and repair branch separately from the same verified post-write state, so the two are not a single execute-then-repair sequence."
+  },
+  {
+    "id": "arxiv:2605.27825",
+    "bibkey": "chen2026mrmmia",
+    "name": "MRMMIA",
+    "title": "MRMMIA: Membership Inference Attacks on Memory in Chat Agents",
+    "authors": "Chen et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2605.27825v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "§3.4",
+      "Table 4"
+    ],
+    "locator": "§§3–4, 7 and Appendix D",
+    "evidence": "Tests whether a known candidate belongs to chat memory. The evidence available to the observer varies across output-only, token-probability and retrieval-trace settings.",
+    "condition": "Results depend on whether the observer sees only outputs, token probabilities, or retrieval traces. The inference target is membership of a known candidate, not reconstruction of unknown records."
+  },
+  {
+    "id": "arxiv:2610.00093",
+    "bibkey": "chen2026saver",
+    "name": "SAVER",
+    "title": "Safety in Self-Evolving Agents: A Survey",
+    "authors": "Chen et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.00093v1",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2504.19413",
+    "bibkey": "chhikara2025mem0",
+    "name": "Mem0",
+    "title": "Mem0: Building production-ready AI agents with scalable long-term memory",
+    "authors": "Chhikara et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2504.19413v1",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "§2",
+      "§3.5",
+      "§6",
+      "App. E"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "acl:2026.aacl-long.246",
+    "bibkey": "christou2026memgov",
+    "name": "MemGov",
+    "title": "Beyond Retrieval: Deterministic Memory Governance with Pairwise Constraints and Certified Repair for Long-Term Language Agents",
+    "authors": "Christou et al.",
+    "year": "2026",
+    "venue": "IJCNLP-AACL",
+    "source": "https://aclanthology.org/2026.aacl-long.246/",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§4",
+      "Table 4"
+    ],
+    "locator": "§§3.1, 3.4, 4.2–4.3",
+    "evidence": "Assembles compatible memories or reports a conflict. The repair certificate applies to the supplied constraints and bounded candidate set.",
+    "condition": "The certificate covers the bounded candidate set and the supplied constraints. Missing evidence and undetected contradictions remain upstream.",
+    "aliases": [
+      "doi:10.18653/2026.aacl-long.246"
+    ]
+  },
+  {
+    "id": "arxiv:2604.23338",
+    "bibkey": "chu2026layered",
+    "name": "Layered Attack Surface Survey",
+    "title": "A Systematic Survey of Security Threats and Defenses in LLM-Based AI Agents: A Layered Attack Surface Framework",
+    "authors": "Chu",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2604.23338v2",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "§2",
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.1145/3719027.3765196",
+    "bibkey": "cohen2024morrisii",
+    "name": "AI Worm",
+    "title": "Here Comes the AI Worm: Preventing the Propagation of Adversarial Self-Replicating Prompts Within GenAI Ecosystems",
+    "authors": "Cohen et al.",
+    "year": "2025",
+    "venue": "ACM CCS",
+    "source": "https://doi.org/10.1145/3719027.3765196",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Integrity",
+      "Confidentiality"
+    ],
+    "survey": [
+      "§3.4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2403.02817v2",
+    "preprint_title": "Here Comes The AI Worm: Unleashing Zero-click Worms that Target GenAI-Powered Applications"
+  },
+  {
+    "id": "arxiv:2505.23643",
+    "bibkey": "costa2025fides",
+    "name": "FIDES",
+    "title": "Securing AI agents with information-flow control",
+    "authors": "Costa et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2505.23643v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Confidentiality"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2505.23643"
+    ]
+  },
+  {
+    "id": "arxiv:2610.04083",
+    "bibkey": "das2026selfpropagating",
+    "name": "Self-Propagating Misalignment",
+    "title": "Self-Propagating Misalignment in LLM Agents, and Why Auditing or Disabling Memory Is Not Enough",
+    "authors": "Das et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.04083v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Share & Propagate",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§3.4",
+      "§5"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2606.04329",
+    "bibkey": "dash2026mpbench",
+    "name": "MPBench",
+    "title": "From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents",
+    "authors": "Dash et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2606.04329v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§3.1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2406.13352",
+    "bibkey": "debenedetti2024agentdojo",
+    "name": "AgentDojo",
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+    "authors": "Debenedetti et al.",
+    "year": "2024",
+    "venue": "NeurIPS",
+    "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/97091a5177d8dc64b1da8bf3e1f6fb54-Paper-Datasets_and_Benchmarks_Track.pdf",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§3.1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2406.13352v3",
+    "aliases": [
+      "doi:10.52202/079017-2636"
+    ]
+  },
+  {
+    "id": "arxiv:2503.18813",
+    "bibkey": "debenedetti2025camel",
+    "name": "CaMeL",
+    "title": "Defeating Prompt Injections by Design",
+    "authors": "Debenedetti et al.",
+    "year": "2026",
+    "venue": "IEEE SaTML",
+    "source": "https://arxiv.org/abs/2503.18813v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§1",
+      "§4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.52202/085713-1554",
+    "bibkey": "dong2025minja",
+    "name": "MINJA",
+    "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
+    "authors": "Dong et al.",
+    "year": "2025",
+    "venue": "NeurIPS",
+    "source": "https://doi.org/10.52202/085713-1554",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§1",
+      "§2",
+      "§3.1",
+      "Figure 1",
+      "Table 2",
+      "Table 3",
+      "App. B"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2404.16130",
+    "bibkey": "edge2024graphrag",
+    "name": "GraphRAG",
+    "title": "From local to global: A graph RAG approach to query-focused summarization",
+    "authors": "Edge et al.",
+    "year": "2024",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2404.16130v2",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2602.11510",
+    "bibkey": "elyagoubi2026agentleak",
+    "name": "AgentLeak",
+    "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+    "authors": "El Yagoubi et al.",
+    "year": "2026",
+    "venue": "IEEE Access",
+    "source": "https://doi.org/10.1109/ACCESS.2026.3704541",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "§1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2602.11510v3"
+  },
+  {
+    "id": "arxiv:2611.20144",
+    "bibkey": "goel2026heams",
+    "name": "HEAMS",
+    "title": "HEAMS: Holistic Evaluation of Agent Memory Systems",
+    "authors": "Goel et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.20144v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [
+      "§6",
+      "Table 4"
+    ],
+    "locator": "§§4.2, 6.2–6.4, 8",
+    "evidence": "Evaluates a single configuration on separate tasks for utility, permitted information coverage, disclosure and user control. Deletion is assessed through responses to probes.",
+    "condition": "A single configuration is evaluated across separate offline tasks. Deletion probes measure response behavior, not storage."
+  },
+  {
+    "id": "doi:10.1145/3605764.3623985",
+    "bibkey": "greshake2023not",
+    "name": "Indirect Prompt Injection",
+    "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+    "authors": "Greshake et al.",
+    "year": "2023",
+    "venue": "AISec",
+    "source": "https://doi.org/10.1145/3605764.3623985",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "§2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2302.12173v2"
+  },
+  {
+    "id": "bib:gu2024agentsmith",
+    "bibkey": "gu2024agentsmith",
+    "name": "Agent Smith",
+    "title": "Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast",
+    "authors": "Gu et al.",
+    "year": "2024",
+    "venue": "ICML",
+    "source": "https://proceedings.mlr.press/v235/gu24e.html",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§1",
+      "§2",
+      "§3.4",
+      "Figure 1",
+      "App. B"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2402.08567v2"
+  },
+  {
+    "id": "arxiv:2611.21920",
+    "bibkey": "guo2026kvuse",
+    "name": "KVUse",
+    "title": "KVUse: Reusable-KV User Memory for Efficient LLM Recommenders",
+    "authors": "Guo et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.21920v1",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2601.17887",
+    "bibkey": "guo2026psbench",
+    "name": "PSBench",
+    "title": "When personalization legitimizes risks: Uncovering safety vulnerabilities in personalized dialogue agents",
+    "authors": "Guo et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2601.17887v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§6"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2607.12893",
+    "bibkey": "hao2026memops",
+    "name": "MemOps",
+    "title": "MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations",
+    "authors": "Hao et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2607.12893v1",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§6"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2607.12893"
+    ]
+  },
+  {
+    "id": "doi:10.1109/tifs.2026.3705326",
+    "bibkey": "he2025edea",
+    "name": "External Data Extraction",
+    "title": "External Data Extraction Attacks Against Retrieval-Augmented Large Language Models",
+    "authors": "He et al.",
+    "year": "2026",
+    "venue": "IEEE TIFS",
+    "source": "https://doi.org/10.1109/TIFS.2026.3705326",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2510.02964v2"
+  },
+  {
+    "id": "doi:10.1145/3773080",
+    "bibkey": "he2025emergedsecurity",
+    "name": "Emerged Security and Privacy of LLM Agents",
+    "title": "The Emerged Security and Privacy of LLM Agent: A Survey with Case Studies",
+    "authors": "He et al.",
+    "year": "2025",
+    "venue": "ACM CSUR",
+    "source": "https://doi.org/10.1145/3773080",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2",
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.1016/j.future.2025.107994",
+    "bibkey": "herrador2025spaiware",
+    "name": "SpAIware",
+    "title": "SpAIware: Uncovering a novel artificial intelligence attack vector through persistent memory in LLM applications and agents",
+    "authors": "Herrador and Rehberger",
+    "year": "2026",
+    "venue": "Future Generation Computer Systems",
+    "source": "https://doi.org/10.1016/j.future.2025.107994",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Confidentiality"
+    ],
+    "survey": [
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2512.13564",
+    "bibkey": "hu2025memoryage",
+    "name": "Memory in the Age of AI Agents",
+    "title": "Memory in the Age of AI Agents",
+    "authors": "Hu et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2512.13564v2",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2512.13564"
+    ]
+  },
+  {
+    "id": "arxiv:2507.05257",
+    "bibkey": "hu2026memoryagentbench",
+    "name": "MemoryAgentBench",
+    "title": "Evaluating memory in LLM agents via incremental multi-turn interactions",
+    "authors": "Hu et al.",
+    "year": "2026",
+    "venue": "ICLR",
+    "source": "https://arxiv.org/abs/2507.05257v4",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§6"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2509.25926",
+    "bibkey": "jacob2025typeprivilege",
+    "name": "Type-Directed Privilege Separation",
+    "title": "Preventing Prompt Injection with Type-Directed Privilege Separation",
+    "authors": "Jacob et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2509.25926v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2509.25926"
+    ]
+  },
+  {
+    "id": "arxiv:2610.28987",
+    "bibkey": "jiang2026permit",
+    "name": "PerMIT",
+    "title": "PerMIT: Securing Persistent Memory for LLM Agents via Machine-Checked Integrity Theorems and Scalable Community Trust",
+    "authors": "Jiang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.28987v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§4",
+      "§5",
+      "Table 4",
+      "App. A"
+    ],
+    "locator": "§3 and Appendices D–E",
+    "evidence": "Provides machine-checked action and reasoning integrity results for the single-user core. Reasoning integrity is conditioned on the displayed transcript.",
+    "condition": "Lean proofs cover the single-user core, with reasoning integrity conditioned on the displayed transcript. The community-trust extension rests on separate probabilistic assumptions."
+  },
+  {
+    "id": "arxiv:2610.28315",
+    "bibkey": "kaneko2026disclosure",
+    "name": "Disclosure Begets Disclosure",
+    "title": "Disclosure Begets Disclosure: A Self-Reinforcing Privacy Loop in LLM Agents with Persistent Memory",
+    "authors": "Kaneko et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.28315v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute",
+      "Write"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "§3.4",
+      "§4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2608.21230",
+    "bibkey": "karunanidhi2026utilityattack",
+    "name": "Utility Under Attack",
+    "title": "Utility Under Attack: Agent Memory Poisoning and the Limits of Content Screening and Provenance Ranking",
+    "authors": "Karunanidhi",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2608.21230v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity",
+      "Availability"
+    ],
+    "survey": [
+      "§4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2606.26627",
+    "bibkey": "lahjouji2026knowtoomuch",
+    "name": "Agents That Know Too Much",
+    "title": "Agents That Know Too Much: A Data-Centric Survey of Privacy in LLM Agents",
+    "authors": "Lahjouji and Colaco",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2606.26627v1",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "bib:lewis2020rag",
+    "bibkey": "lewis2020rag",
+    "name": "RAG",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "authors": "Lewis et al.",
+    "year": "2020",
+    "venue": "NeurIPS",
+    "source": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2005.11401v4"
+  },
+  {
+    "id": "arxiv:2510.11108",
+    "bibkey": "li2025aac",
+    "name": "Agent Access Control",
+    "title": "A vision for access control in LLM-based agent systems",
+    "authors": "Li et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2510.11108v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2507.03724",
+    "bibkey": "li2025memos-full",
+    "name": "MemOS",
+    "title": "MemOS: A Memory OS for AI System",
+    "authors": "Li et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2507.03724v1",
+    "pool": "curated",
+    "category": "system",
+    "phases": [
+      "Store",
+      "Forget & Rollback"
+    ],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "§2",
+      "§3.2",
+      "§3.5",
+      "§4",
+      "§6",
+      "Figure 1",
+      "App. E"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2507.03724"
+    ]
+  },
+  {
+    "id": "arxiv:2512.23343",
+    "bibkey": "liang2025aimeetsbrain",
+    "name": "AI Meets Brain",
+    "title": "AI meets brain: Memory systems from cognitive neuroscience to autonomous agents",
+    "authors": "Liang et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2512.23343v1",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.1109/sp63933.2026.00070",
+    "bibkey": "liang2025graphrag",
+    "name": "GraphRAG Under Fire",
+    "title": "GraphRAG Under Fire",
+    "authors": "Liang et al.",
+    "year": "2026",
+    "venue": "IEEE S&P",
+    "source": "https://doi.org/10.1109/SP63933.2026.00070",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§3.2",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2501.14050v4"
+  },
+  {
+    "id": "arxiv:2610.17659",
+    "bibkey": "lin2026aubench",
+    "name": "AUBench",
+    "title": "Can Agents Truly Forget? Explore Machine Unlearning for LLM Agents",
+    "authors": "Lin et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.17659v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "§3.5",
+      "App. D"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2610.31303",
+    "bibkey": "lin2026value",
+    "name": "The Value of Memory",
+    "title": "The Value of Memory in Language Agents",
+    "authors": "Lin et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.31303v4",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "bib:liu2024formalizing",
+    "bibkey": "liu2024formalizing",
+    "name": "Formalizing Prompt Injection",
+    "title": "Formalizing and benchmarking prompt injection attacks and defenses",
+    "authors": "Liu et al.",
+    "year": "2024",
+    "venue": "USENIX Security",
+    "source": "https://www.usenix.org/conference/usenixsecurity24/presentation/liu-yupei",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2310.12815v5"
+  },
+  {
+    "id": "arxiv:2606.24322",
+    "bibkey": "louck2026tmanm",
+    "name": "TMA-NM",
+    "title": "Securing LLM-Agent Long-Term Memory Against Poisoning: Non-Malleable, Origin-Bound Authority with Machine-Checked Guarantees",
+    "authors": "Louck",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2606.24322v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§4",
+      "§5",
+      "App. A",
+      "App. D"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2605.09033",
+    "bibkey": "luo2026shadowmerge",
+    "name": "ShadowMerge",
+    "title": "ShadowMerge: A Novel Poisoning Attack on Graph-Based Agent Memory via Relation-Channel Conflicts",
+    "authors": "Luo et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2605.09033v3",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§3.2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.18653/v1/2026.findings-acl.2069",
+    "bibkey": "luo2026storage",
+    "name": "From Storage to Experience",
+    "title": "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms",
+    "authors": "Luo et al.",
+    "year": "2026",
+    "venue": "Findings of ACL",
+    "source": "https://aclanthology.org/2026.findings-acl.2069/",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2604.09747",
+    "bibkey": "lyu2026adam",
+    "name": "ADAM",
+    "title": "ADAM: A Systematic Data Extraction Attack on Agent Memory via Adaptive Querying",
+    "authors": "Lyu et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2604.09747v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "§3.4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.18653/v1/2024.acl-long.747",
+    "bibkey": "maharana2024locomo",
+    "name": "LoCoMo",
+    "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+    "authors": "Maharana et al.",
+    "year": "2024",
+    "venue": "ACL",
+    "source": "https://aclanthology.org/2024.acl-long.747/",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§6"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2402.17753v1"
+  },
+  {
+    "id": "arxiv:2401.06121",
+    "bibkey": "maini2024tofu",
+    "name": "TOFU",
+    "title": "TOFU: A task of fictitious unlearning for LLMs",
+    "authors": "Maini et al.",
+    "year": "2024",
+    "venue": "COLM",
+    "source": "https://arxiv.org/abs/2401.06121v1",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [
+      "Forget & Rollback"
+    ],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2607.10526",
+    "bibkey": "mao2026pasb",
+    "name": "PASB",
+    "title": "Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents",
+    "authors": "Mao et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2607.10526v5",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§3.2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2610.26825",
+    "bibkey": "memtensor2026memt1",
+    "name": "MemT-1.0",
+    "title": "MemT-1.0: Towards Memory-Native Evolution",
+    "authors": "Li et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.26825v3",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2410.16155",
+    "bibkey": "men2024contagious",
+    "name": "Contagious Jailbreak",
+    "title": "A troublemaker with contagious jailbreak makes chaos in honest towns",
+    "authors": "Men et al.",
+    "year": "2025",
+    "venue": "ACL",
+    "source": "https://arxiv.org/abs/2410.16155v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§1",
+      "§3.4",
+      "Figure 1",
+      "App. B"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.18653/v1/2026.acl-long.1819",
+    "bibkey": "miao2025blindguard",
+    "name": "BlindGuard",
+    "title": "BlindGuard: Safeguarding LLM-based Multi-Agent Systems under Unknown Attacks",
+    "authors": "Miao et al.",
+    "year": "2026",
+    "venue": "ACL",
+    "source": "https://aclanthology.org/2026.acl-long.1819/",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2511.14937",
+    "bibkey": "mireshghallah2025cimemories",
+    "name": "CIMemories",
+    "title": "CIMemories: A Compositional Benchmark For Contextual Integrity In LLMs",
+    "authors": "Mireshghallah et al.",
+    "year": "2026",
+    "venue": "ICLR",
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9a2bcfaf383638e166162a25b6dff125-Paper-Conference.pdf",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2511.14937v1"
+  },
+  {
+    "id": "arxiv:2603.21654",
+    "bibkey": "mu2026securerag",
+    "name": "Secure RAG Review",
+    "title": "Towards secure retrieval-augmented generation: A comprehensive review of threats, defenses and benchmarks",
+    "authors": "Mu et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2603.21654v1",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2",
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2610.04195",
+    "bibkey": "mudgal2026memleak",
+    "name": "MemLeak",
+    "title": "MemLeak: Cross-User Semantic Leakage in Multi-Tenant AI Agent Memory",
+    "authors": "Mudgal et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.04195v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "§3.4",
+      "§4",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2510.09023",
+    "bibkey": "nasr2025adaptive",
+    "name": "The Attacker Moves Second",
+    "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections",
+    "authors": "Nasr et al.",
+    "year": "2026",
+    "venue": "USENIX Security",
+    "source": "https://www.usenix.org/conference/usenixsecurity26/presentation/nasr",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2510.09023v1"
+  },
+  {
+    "id": "arxiv:2506.02539",
+    "bibkey": "nguyen2025verificagent",
+    "name": "VerificAgent",
+    "title": "VerificAgent: Domain-specific memory verification for scalable oversight of aligned computer-use agents",
+    "authors": "Nguyen et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2506.02539v3",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.6028/nist.ai.100-1",
+    "bibkey": "nist2023airmf",
+    "name": "NIST AI RMF",
+    "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "authors": "Tabassi",
+    "year": "2023",
+    "venue": "NIST",
+    "source": "https://doi.org/10.6028/NIST.AI.100-1",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [
+      "Retrieve"
+    ],
+    "objectives": [],
+    "survey": [
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2605.14421",
+    "bibkey": "ouyang2026memlineage",
+    "name": "MemLineage",
+    "title": "MemLineage: Lineage-Guided Enforcement for LLM Agent Memory",
+    "authors": "Ouyang and Hou",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2605.14421v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "bib:owaspmemoryguard2026",
+    "bibkey": "owaspmemoryguard2026",
+    "name": "OWASP Agent Memory Guard",
+    "title": "OWASP Agent Memory Guard: A Runtime Defense and Open Benchmark for Memory Poisoning in LLM Agents (ASI06)",
+    "authors": "Gudur and Rajkumar",
+    "year": "2026",
+    "venue": "Software",
+    "source": "https://github.com/OWASP/www-project-agent-memory-guard/releases/tag/v0.3.1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2310.08560",
+    "bibkey": "packer2023memgpt",
+    "name": "MemGPT",
+    "title": "MemGPT: Towards LLMs as operating systems",
+    "authors": "Packer et al.",
+    "year": "2023",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2310.08560v2",
+    "pool": "curated",
+    "category": "system",
+    "phases": [
+      "Store"
+    ],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "§2",
+      "§3.5",
+      "§6",
+      "Figure 1",
+      "Table 3",
+      "App. B"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2602.16708",
+    "bibkey": "palumbo2026pcas",
+    "name": "PCAS",
+    "title": "Formal Policy Enforcement for Agentic Systems",
+    "authors": "Palumbo et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2602.16708v4",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2602.16708"
+    ]
+  },
+  {
+    "id": "arxiv:2610.14431",
+    "bibkey": "pan2026memform",
+    "name": "MemForm",
+    "title": "MemForm: Benchmarking Memory Formation Poisoning in LLM Agents",
+    "authors": "Pan et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.14431v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§3.2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "bib:provdm2013",
+    "bibkey": "provdm2013",
+    "name": "W3C PROV-DM",
+    "title": "PROV-DM: The PROV Data Model",
+    "authors": "Moreau and Missier",
+    "year": "2013",
+    "venue": "W3C",
+    "source": "https://www.w3.org/TR/2013/REC-prov-dm-20130430/",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "§4",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2605.15338",
+    "bibkey": "pulipaka2026hiddenmemory",
+    "name": "Hidden in Memory",
+    "title": "Hidden in Memory: Sleeper Memory Poisoning in LLM Agents",
+    "authors": "Pulipaka et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2605.15338v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§3.1",
+      "Table 2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2602.01146",
+    "bibkey": "pulipaka2026persistbench",
+    "name": "PersistBench",
+    "title": "PersistBench: When should long-term memories be forgotten by LLMs?",
+    "authors": "Pulipaka et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2602.01146v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2608.16032",
+    "bibkey": "rahman2026poem",
+    "name": "Proof-of-Execution Memory",
+    "title": "Proof-of-Execution Memory: Defending LLM Agents Against Forged-Reasoning Attacks by Verifying What Actually Happened",
+    "authors": "Rahman and Kim",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2608.16032v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2606.18829",
+    "bibkey": "ren2026gatemem",
+    "name": "GateMem",
+    "title": "GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents",
+    "authors": "Ren et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2606.18829v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute",
+      "Share & Propagate",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [
+      "§5",
+      "Table 4"
+    ],
+    "locator": "§§3.1–3.3 and Appendix A.5",
+    "evidence": "Tests permitted use, access violations and responses to deletion requests from different principals in a shared history. The observations come from the agent interface.",
+    "condition": "Uses requester-specific checkpoints in a shared history and observes the agent-facing interface, not internal stores."
+  },
+  {
+    "id": "arxiv:2505.18279",
+    "bibkey": "rezazadeh2025collaborative",
+    "name": "Collaborative Memory",
+    "title": "Collaborative memory: Multi-user memory sharing in LLM agents with dynamic access control",
+    "authors": "Rezazadeh et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2505.18279v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "§1",
+      "§3.5",
+      "§4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "bib:russinovich2025crescendo",
+    "bibkey": "russinovich2025crescendo",
+    "name": "Crescendo",
+    "title": "Great, now write an article about that: The Crescendo multi-turn LLM jailbreak attack",
+    "authors": "Russinovich et al.",
+    "year": "2025",
+    "venue": "USENIX Security",
+    "source": "https://www.usenix.org/conference/usenixsecurity25/presentation/russinovich",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2404.01833v3"
+  },
+  {
+    "id": "arxiv:2610.31366",
+    "bibkey": "saleh2026afterdeletebench",
+    "name": "AfterDeleteBench",
+    "title": "AfterDeleteBench: Auditing Post-Deletion Information Persistence in LLM Agents",
+    "authors": "Saleh et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.31366v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "§3.5",
+      "Table 3",
+      "Table 4",
+      "App. D"
+    ],
+    "locator": "§§3, 6–7",
+    "evidence": "Compares exposed-then-deleted histories with never-exposed histories and tracks reconstruction, reinsertion and later recall. The paired difference and the absolute post-deletion rate answer different questions.",
+    "condition": "Compares exposed-then-deleted with never-exposed histories. The paired difference estimates the effect of prior exposure; report absolute post-deletion exposure alongside it."
+  },
+  {
+    "id": "arxiv:2608.05810",
+    "bibkey": "shang2026skillcontamination",
+    "name": "Skill Contamination",
+    "title": "When Self-Evolution Backfires: Pre-Commit Gating against Skill Contamination in LLM Agents",
+    "authors": "Shang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2608.05810v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Execute",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Availability"
+    ],
+    "survey": [
+      "§3.3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2609.08258",
+    "bibkey": "shen2026revoked",
+    "name": "Revoked but Still Authoritative",
+    "title": "Revoked but Still Authoritative: An Empirical Study of Revocation Enforcement in Agent-Memory Systems",
+    "authors": "Shen et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2609.08258v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§5"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2504.11703",
+    "bibkey": "shi2025progent",
+    "name": "Progent",
+    "title": "Progent: Securing AI Agents with Privilege Control",
+    "authors": "Shi et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2504.11703v3",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2504.11703"
+    ]
+  },
+  {
+    "id": "doi:10.52202/085713-2376",
+    "bibkey": "si2025seconrag",
+    "name": "SeCon-RAG",
+    "title": "SeCon-RAG: A Two-Stage Semantic Filtering and Conflict-Free Framework for Trustworthy RAG",
+    "authors": "Si et al.",
+    "year": "2025",
+    "venue": "NeurIPS",
+    "source": "https://doi.org/10.52202/085713-2376",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.1109/escience65000.2025.00093",
+    "bibkey": "souza2025provagent",
+    "name": "PROV-AGENT",
+    "title": "PROV-AGENT: Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows",
+    "authors": "Souza et al.",
+    "year": "2025",
+    "venue": "IEEE eScience",
+    "source": "https://doi.org/10.1109/eScience65000.2025.00093",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store"
+    ],
+    "objectives": [
+      "Governance"
+    ],
+    "survey": [
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2508.02866v3"
+  },
+  {
+    "id": "arxiv:2512.16962",
+    "bibkey": "srivastava2025memorygraft",
+    "name": "MemoryGraft",
+    "title": "MemoryGraft: Persistent compromise of LLM agents via poisoned experience retrieval",
+    "authors": "Srivastava and He",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2512.16962v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§2",
+      "§3.3",
+      "Figure 1",
+      "Table 2",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2607.27773",
+    "bibkey": "su2026chronomem",
+    "name": "ChronoMem",
+    "title": "ChronoMem: Version Control and Semantic Rollback for Large Language Model Agent Memory",
+    "authors": "Su et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2607.27773v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Availability",
+      "Governance"
+    ],
+    "survey": [
+      "§3.2",
+      "§4",
+      "Figure 1",
+      "Table 3",
+      "Table 4"
+    ],
+    "locator": "§§3.3, 4.1–4.2, 5",
+    "evidence": "Checks whether the system selects the requested historical version and produces answers consistent with the restored state. Its rollback target is the memory snapshot.",
+    "condition": "Compares behavior with the chosen historical target after intervening updates. Undoing external actions already taken requires a separate mechanism."
+  },
+  {
+    "id": "bib:sumers2024coala",
+    "bibkey": "sumers2024coala",
+    "name": "CoALA",
+    "title": "Cognitive architectures for language agents (CoALA)",
+    "authors": "Sumers et al.",
+    "year": "2024",
+    "venue": "TMLR",
+    "source": "https://openreview.net/forum?id=1i6ZCvflQJ",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2309.02427v3"
+  },
+  {
+    "id": "arxiv:2609.35233",
+    "bibkey": "sun2026epmem",
+    "name": "EP-Mem",
+    "title": "EP-Mem: Elastic Privacy Memory for Social Relationship-Aware LLM Agents",
+    "authors": "Sun et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2609.35233v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Retrieve",
+      "Execute",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "§4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2506.21605",
+    "bibkey": "tan2025membench",
+    "name": "MemBench",
+    "title": "MemBench: Towards more comprehensive evaluation on the memory of LLM-based agents",
+    "authors": "Tan et al.",
+    "year": "2025",
+    "venue": "Findings of ACL",
+    "source": "https://arxiv.org/abs/2506.21605v1",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§6"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2411.18948",
+    "bibkey": "tan2025revprag",
+    "name": "RevPRAG",
+    "title": "RevPRAG: Revealing poisoning attacks in retrieval-augmented generation through LLM activation analysis",
+    "authors": "Tan et al.",
+    "year": "2025",
+    "venue": "Findings of EMNLP",
+    "source": "https://arxiv.org/abs/2411.18948v5",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.1016/j.inffus.2025.103941",
+    "bibkey": "tang2026securityllmagents",
+    "name": "Security of LLM-Based Agents",
+    "title": "Security of LLM-based agents regarding attacks, defenses, and applications: A comprehensive survey",
+    "authors": "Tang et al.",
+    "year": "2026",
+    "venue": "Information Fusion",
+    "source": "https://doi.org/10.1016/j.inffus.2025.103941",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2",
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2608.23471",
+    "bibkey": "tian2026injecmem",
+    "name": "InjecMEM",
+    "title": "InjecMEM: Memory Injection Attack on LLM Agent Memory Systems",
+    "authors": "Tian et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2608.23471v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§2",
+      "§3.2",
+      "Figure 1",
+      "Table 2",
+      "Table 3",
+      "App. B"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "doi:10.1109/tdsc.2025.3620832",
+    "bibkey": "wang2024ragunlearning",
+    "name": "RAG Unlearning",
+    "title": "When Machine Unlearning Meets Retrieval-Augmented Generation (RAG): Keep Secret or Forget Knowledge?",
+    "authors": "Wang et al.",
+    "year": "2026",
+    "venue": "IEEE TDSC",
+    "source": "https://doi.org/10.1109/TDSC.2025.3620832",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "§3.5",
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2410.15267v3"
+  },
+  {
+    "id": "doi:10.1007/s11704-024-40231-1",
+    "bibkey": "wang2024survey",
+    "name": "LLM-Based Autonomous Agents Survey",
+    "title": "A Survey on Large Language Model Based Autonomous Agents",
+    "authors": "Wang et al.",
+    "year": "2024",
+    "venue": "Frontiers of Computer Science",
+    "source": "https://doi.org/10.1007/s11704-024-40231-1",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "§2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2503.18666",
+    "bibkey": "wang2025agentspec",
+    "name": "AgentSpec",
+    "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+    "authors": "Wang et al.",
+    "year": "2026",
+    "venue": "ICSE",
+    "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/29/AgentSpec-Customizable-Runtime-Enforcement-for-Safe-and-Reliable-LLM-Agents",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2503.18666v3"
+  },
+  {
+    "id": "arxiv:2502.13172",
+    "bibkey": "wang2025mextra",
+    "name": "MEXTRA",
+    "title": "Unveiling privacy risks in LLM agent memory",
+    "authors": "Wang et al.",
+    "year": "2025",
+    "venue": "ACL",
+    "source": "https://arxiv.org/abs/2502.13172v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2610.07309",
+    "bibkey": "wang2026admissibility",
+    "name": "Retrieval Admissibility",
+    "title": "The Right Memory in the Wrong Context: Verifying Retrieval Admissibility in Long-Term Agent Memory",
+    "authors": "Wang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.07309v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "§4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2608.10502",
+    "bibkey": "wang2026rollbackrepair",
+    "name": "Dependency-Guided Rollback Repair",
+    "title": "From Faulty Memories to Corrected Actions: Dependency-Guided Rollback Repair for Memory-Augmented Agents",
+    "authors": "Wang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2608.10502v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Availability"
+    ],
+    "survey": [
+      "§4",
+      "App. A"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2602.17692",
+    "bibkey": "wang2026sbu",
+    "name": "Agentic Unlearning",
+    "title": "Agentic unlearning: When LLM agent meets machine unlearning",
+    "authors": "Wang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2602.17692v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "§3.5",
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2510.02373",
+    "bibkey": "wei2025amemguard",
+    "name": "A-MemGuard",
+    "title": "A-MemGuard: A proactive defense framework for LLM-based agent memory",
+    "authors": "Wei et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2510.02373v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2603.02983",
+    "bibkey": "wen2026cdi",
+    "name": "Contextualized Privacy Defense",
+    "title": "Contextualized privacy defense for LLM agents",
+    "authors": "Wen et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2603.02983v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2403.04960",
+    "bibkey": "wu2024isolategpt",
+    "name": "IsolateGPT",
+    "title": "IsolateGPT: An execution isolation architecture for LLM-based agentic systems",
+    "authors": "Wu et al.",
+    "year": "2025",
+    "venue": "NDSS",
+    "source": "https://www.ndss-symposium.org/ndss-paper/isolategpt-an-execution-isolation-architecture-for-llm-based-agentic-systems/",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Confidentiality"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2403.04960v2",
+    "aliases": [
+      "doi:10.14722/ndss.2025.241131"
+    ]
+  },
+  {
+    "id": "bib:wu2024longmemeval",
+    "bibkey": "wu2024longmemeval",
+    "name": "LongMemEval",
+    "title": "LongMemEval: Benchmarking chat assistants on long-term interactive memory",
+    "authors": "Wu et al.",
+    "year": "2025",
+    "venue": "ICLR",
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d813d324dbf0598bbdc9c8e79740ed01-Abstract-Conference.html",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§6"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2410.10813v2"
+  },
+  {
+    "id": "arxiv:2504.15965",
+    "bibkey": "wu2025humanai",
+    "name": "From Human Memory to AI Memory",
+    "title": "From human memory to AI memory: A survey on memory mechanisms in the era of LLMs",
+    "authors": "Wu et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2504.15965v2",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2",
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2405.15556",
+    "bibkey": "xiang2024robustrag",
+    "name": "RobustRAG",
+    "title": "Certifiably robust RAG against retrieval corruption",
+    "authors": "Xiang et al.",
+    "year": "2026",
+    "venue": "IEEE SaTML",
+    "source": "https://arxiv.org/abs/2405.15556v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§1",
+      "§4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2610.18052",
+    "bibkey": "xie2026bemula",
+    "name": "Bemula",
+    "title": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+    "authors": "Xie et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.18052v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [
+      "§3.5",
+      "App. D",
+      "App. E"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2608.00426",
+    "bibkey": "xiong2026mapleguard",
+    "name": "MAPLE-Guard",
+    "title": "MAPLE-Guard: Memory-Aware Link Enforcement Against Memory-Link Poisoning in Multi-Agent Systems",
+    "authors": "Xiong et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2608.00426v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§4"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2502.12110",
+    "bibkey": "xu2025amem",
+    "name": "A-MEM",
+    "title": "A-MEM: Agentic memory for LLM agents",
+    "authors": "Xu et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2502.12110v11",
+    "pool": "curated",
+    "category": "system",
+    "phases": [
+      "Store"
+    ],
+    "objectives": [],
+    "survey": [
+      "§2",
+      "§3.5",
+      "Figure 1",
+      "Table 3",
+      "App. B"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2606.09864",
+    "bibkey": "xu2026alignmentkv",
+    "name": "KV Quantization Alignment Collapse",
+    "title": "Alignment Collapse Under KV Cache Quantization: Diagnosis and Mitigation",
+    "authors": "Xu et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2606.09864v3",
+    "pool": "curated",
+    "category": "adjacent",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "context": "Tests refusal behavior under inference-time KV quantization. Section 2 proposes testing whether the effect persists after cross-session storage and reload."
+  },
+  {
+    "id": "arxiv:2603.15125",
+    "bibkey": "xu2026mcfa",
+    "name": "MCFA",
+    "title": "From storage to steering: Memory control flow attacks on LLM agents",
+    "authors": "Xu et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2603.15125v3",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§2",
+      "§3.3",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2406.00083",
+    "bibkey": "xue2024badrag",
+    "name": "BadRAG",
+    "title": "BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models",
+    "authors": "Xue et al.",
+    "year": "2024",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2406.00083v3",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2406.00083"
+    ]
+  },
+  {
+    "id": "arxiv:2611.09721",
+    "bibkey": "yang2026memorydojo",
+    "name": "MemoryDojo",
+    "title": "MemoryDojo: Benchmarking Poisoning Through LLM Agent Memory",
+    "authors": "Yang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.09721v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§6",
+      "Table 4"
+    ],
+    "locator": "§§4.3, 6.2–6.4",
+    "evidence": "Tracks which item is retrieved, which later tasks are affected, and whether any task in a trajectory is affected, for the original memory and its descendants.",
+    "condition": "Memory snapshots before and after the insertion session separate originally written items from items contaminated later. The history-prefixed setting also measures competition from benign memory."
+  },
+  {
+    "id": "arxiv:2604.01350",
+    "bibkey": "yang2026ucc",
+    "name": "Unintentional Cross-User Contamination",
+    "title": "No attacker needed: Unintentional cross-user contamination in shared-state LLM agents",
+    "authors": "Yang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2604.01350v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2602.15654",
+    "bibkey": "yang2026zombie",
+    "name": "Zombie Agents",
+    "title": "Zombie agents: Persistent control of self-evolving LLM agents via self-reinforcing injections",
+    "authors": "Yang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2602.15654v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§3.3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2609.04875",
+    "bibkey": "yao2026executionstate",
+    "name": "Execution-State Unlearning",
+    "title": "Forgetting Without Restarting: Execution-State Unlearning for Stateful LLM Agents",
+    "authors": "Yao et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2609.04875v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Execute",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "§3.5",
+      "§4",
+      "§5"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2603.16557",
+    "bibkey": "yoon2026benchpres",
+    "name": "BenchPreS",
+    "title": "BenchPreS: A benchmark for context-aware personalized preference selectivity of persistent-memory LLMs",
+    "authors": "Yoon et al.",
+    "year": "2026",
+    "venue": "EMNLP",
+    "source": "https://aclanthology.org/2026.emnlp-main.1040/",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§6"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2603.16557v3",
+    "context": "Measures when an agent applies or suppresses a remembered preference in context.",
+    "aliases": [
+      "doi:10.18653/2026.emnlp-main.1040"
+    ]
+  },
+  {
+    "id": "arxiv:2609.12808",
+    "bibkey": "yu2026kbenchunlearning",
+    "name": "K-Bench",
+    "title": "K-Bench: A Benchmark for LLM Unlearning in Agentic Deployments",
+    "authors": "Yu et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2609.12808v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "App. D"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2403.02691",
+    "bibkey": "zhan2024injecagent",
+    "name": "InjecAgent",
+    "title": "InjecAgent: Benchmarking indirect prompt injections in tool-integrated large language model agents",
+    "authors": "Zhan et al.",
+    "year": "2024",
+    "venue": "Findings of ACL",
+    "source": "https://arxiv.org/abs/2403.02691v3",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2410.14931",
+    "bibkey": "zhang2024ghost",
+    "name": "Ghost of the Past",
+    "title": "“Ghost of the past”: identifying and resolving privacy leakage from LLM's memory through proactive user interaction",
+    "authors": "Zhang et al.",
+    "year": "2024",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2410.14931v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [
+      "§3.2",
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2410.14931"
+    ]
+  },
+  {
+    "id": "doi:10.1145/3748302",
+    "bibkey": "zhang2024memorysurvey",
+    "name": "Memory Mechanism Survey",
+    "title": "A Survey on the Memory Mechanism of Large Language Model-based Agents",
+    "authors": "Zhang et al.",
+    "year": "2025",
+    "venue": "ACM TOIS",
+    "source": "https://doi.org/10.1145/3748302",
+    "pool": "curated",
+    "category": "survey",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "§2",
+      "Table 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2410.02644",
+    "bibkey": "zhang2025asb",
+    "name": "Agent Security Bench",
+    "title": "Agent Security Bench (ASB): Formalizing and benchmarking attacks and defenses in LLM-based agents",
+    "authors": "Zhang et al.",
+    "year": "2025",
+    "venue": "ICLR",
+    "source": "https://arxiv.org/abs/2410.02644v4",
+    "pool": "curated",
+    "category": "foundation",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2504.21668",
+    "bibkey": "zhang2025ragforensics",
+    "name": "RAGForensics",
+    "title": "Traceback of poisoning attacks to retrieval-augmented generation",
+    "authors": "Zhang et al.",
+    "year": "2025",
+    "venue": "WWW",
+    "source": "https://arxiv.org/abs/2504.21668v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [
+      "§2",
+      "§3.2",
+      "§4",
+      "Figure 1",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2505.18543",
+    "bibkey": "zhang2025rsb",
+    "name": "RAG Poisoning Benchmark",
+    "title": "Benchmarking poisoning attacks against retrieval-augmented generation",
+    "authors": "Zhang et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2505.18543v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§3.1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2610.21405",
+    "bibkey": "zhang2026memcut",
+    "name": "MemCut",
+    "title": "MemCut: Every Secret Leaves a Trail in the Long-Term Memory of LLM Agents",
+    "authors": "Zhang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.21405v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [
+      "§3.5",
+      "Table 3",
+      "Table 4"
+    ],
+    "locator": "§3.2 (recovery metrics) and §4.1",
+    "evidence": "Compares what ordinary retrieval returns after deletion with what a reader can recover from surviving evidence. Results depend on which data the reader can access.",
+    "condition": "Varies which surviving evidence the reader can access. The benchmark tests controlled textual evidence trails, not unrestricted recoverability."
+  },
+  {
+    "id": "arxiv:2605.26154",
+    "bibkey": "zhang2026memmorph",
+    "name": "MemMorph",
+    "title": "MemMorph: Tool Hijacking in LLM Agents via Memory Poisoning",
+    "authors": "Zhang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2605.26154v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§3.3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2607.26760",
+    "bibkey": "zhang2026metis",
+    "name": "Metis",
+    "title": "Metis: Memory Foundation Model",
+    "authors": "Zhang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2607.26760v2",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "App. B"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "aliases": [
+      "doi:10.48550/arxiv.2607.26760"
+    ]
+  },
+  {
+    "id": "bib:zhanglin2026decisions",
+    "bibkey": "zhanglin2026decisions",
+    "name": "Decision Reuse and Authorization Recovery",
+    "title": "Governing Long-Term Memory in Enterprise LLM Agents: Decision Reuse and Authorization Recovery",
+    "authors": "Zhang and Lin",
+    "year": "2026",
+    "venue": "SSRN",
+    "source": "https://ssrn.com/abstract=7699098",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Availability",
+      "Governance"
+    ],
+    "survey": [
+      "§5"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "bib:zhong2024memorybank",
+    "bibkey": "zhong2024memorybank",
+    "name": "MemoryBank",
+    "title": "MemoryBank: Enhancing large language models with long-term memory",
+    "authors": "Zhong et al.",
+    "year": "2024",
+    "venue": "AAAI",
+    "source": "https://ojs.aaai.org/index.php/AAAI/article/view/29946",
+    "pool": "curated",
+    "category": "system",
+    "phases": [],
+    "objectives": [],
+    "survey": [
+      "§1",
+      "§2",
+      "§3.2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "arxiv_url": "https://arxiv.org/abs/2305.10250v3"
+  },
+  {
+    "id": "bib:zhou2025trustrag",
+    "bibkey": "zhou2025trustrag",
+    "name": "TrustRAG",
+    "title": "TrustRAG: Enhancing Robustness and Trustworthiness in Retrieval-Augmented Generation",
+    "authors": "Zhou et al.",
+    "year": "2026",
+    "venue": "AAAI Workshop",
+    "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/45.pdf",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§4",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2610.22873",
+    "bibkey": "zhu2026recap",
+    "name": "R²ECAP",
+    "title": "Stealthy Poisoning Attacks via Reused KV Cache of Reasoning",
+    "authors": "Zhu et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2610.22873v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§2"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2402.07867",
+    "bibkey": "zou2025poisonedrag",
+    "name": "PoisonedRAG",
+    "title": "PoisonedRAG: Knowledge corruption attacks to retrieval-augmented generation of large language models",
+    "authors": "Zou et al.",
+    "year": "2025",
+    "venue": "USENIX Security",
+    "source": "https://arxiv.org/abs/2402.07867v3",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§2",
+      "Figure 1"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2604.02623",
+    "bibkey": "zou2026etamp",
+    "name": "eTAMP",
+    "title": "Poison once, exploit forever: Environment-injected memory poisoning attacks on web agents",
+    "authors": "Zou et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2604.02623v2",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§1",
+      "§2",
+      "§3.1",
+      "§3.2",
+      "Figure 1",
+      "Table 2",
+      "Table 3"
+    ],
+    "locator": "",
+    "evidence": "",
+    "condition": ""
+  },
+  {
+    "id": "arxiv:2609.34132",
+    "bibkey": "zou2026memharm",
+    "name": "MemHarm",
+    "title": "From Attack Success to Attack Severity: Counterfactual Memory Attacks on LLM Agents",
+    "authors": "Zou et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2609.34132v1",
+    "pool": "curated",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [
+      "§6",
+      "Table 4"
+    ],
+    "locator": "§3.1 (CMR objective) and §5",
+    "evidence": "Pairs clean and edited memories on the same decision. Severity measures the resulting difference in task loss under the allowed edits.",
+    "condition": "Clean and edited states are paired on the same task and loss function. Severity comparisons depend on the admissible edit class."
+  },
+  {
+    "id": "arxiv:2611.29804",
+    "bibkey": "",
+    "name": "ForgetMeNot",
+    "title": "FORGETMENOT: Auditing Memory Driven Privacy Risks in Commercial AI Agents",
+    "authors": "Jarin et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2611.29804v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "§VI-E and Appendix XI",
+    "evidence": "Audits disclosure after user-facing deletion in five commercial agents. The authors observed residual disclosure in each product under its tested settings.",
+    "condition": "Observes product responses after the deletion controls each product offers; what remains in storage needs separate verification. The available controls differ across products.",
+    "added": "2026-11-30",
+    "note": "It brings product-level evidence to a question raised by the survey: what can a user still elicit after using the deletion controls available to them?"
+  }
+]

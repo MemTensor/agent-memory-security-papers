@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite the survey it accompanies."
+title: "Agent Memory Security Papers"
+type: dataset
+# Dataset license. Source code is MIT-licensed as specified in LICENSE.
+license: CC-BY-4.0
+authors:
+  - family-names: Lin
+    given-names: Zehao
+  - family-names: Hao
+    given-names: Xixuan
+  - family-names: Fu
+    given-names: Renyu
+  - family-names: Cui
+    given-names: Shaobo
+  - family-names: Chen
+    given-names: Kai
+  - family-names: Li
+    given-names: Chunyu
+  - family-names: Li
+    given-names: Zhiyu
+  - family-names: Xiong
+    given-names: Feiyu
+preferred-citation:
+  type: conference-paper
+  title: "A Survey on Long-Term Memory Security in LLM Agents: Attacks, Defenses, and Governance Across the Memory Lifecycle"
+  authors:
+    - family-names: Lin
+      given-names: Zehao
+    - family-names: Hao
+      given-names: Xixuan
+    - family-names: Fu
+      given-names: Renyu
+    - family-names: Cui
+      given-names: Shaobo
+    - family-names: Chen
+      given-names: Kai
+    - family-names: Li
+      given-names: Chunyu
+    - family-names: Li
+      given-names: Zhiyu
+    - family-names: Xiong
+      given-names: Feiyu
+  collection-title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  year: 2026
+  start: 52221
+  end: 52235
+  url: "https://aclanthology.org/2026.emnlp-main.2296/"

@@ -1,0 +1,18 @@
+Agent Memory Security Papers
+
+The repository scripts, tests and CI workflow are licensed under the MIT
+License. See LICENSES/MIT.txt.
+
+The paper-list compilation and original text, including the README,
+contribution template, evidence notes and generated Markdown lists, are
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+See LICENSES/CC-BY-4.0.txt or https://creativecommons.org/licenses/by/4.0/.
+
+For attribution, credit the Agent Memory Security Papers contributors, link
+to the repository and the license, and indicate any changes.
+
+The lifecycle illustration (assets/memory-lifecycle.png) is reproduced from
+the EMNLP paper under the original publisher’s CC BY 4.0 license. See the
+figure credit in README.md.
+
+Linked papers, standards and other third-party works retain their own terms.

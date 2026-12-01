@@ -1,0 +1,12 @@
+# macOS and iCloud metadata
+.DS_Store
+._*
+Icon?
+*.icloud
+.Spotlight-V100
+.Trashes
+
+# Python
+__pycache__/
+*.pyc
+.venv/
