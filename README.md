@@ -69,7 +69,7 @@ Open a pull request that adds an entry to [papers.json](papers.json) with `"pool
 
 To promote a paper to the curated list with an evidence note, fill `evidence` with the observation or guarantee, `condition` with the comparison or assumptions behind it, and `locator` with a section, figure, or table where readers can check it. Replications, negative results, and counterexamples qualify. Authors are welcome to submit their own work and are asked to say so in the pull request.
 
-Run `python3 render.py` after editing the data. `python3 render.py --check` validates the entries and verifies that both lists are current; run it locally before submitting a pull request. The survey's LaTeX source is maintained separately.
+Run `python3 render.py` after editing the data. `python3 render.py --check` validates the entries and verifies that both lists are current; the same check runs on every pull request. The survey's LaTeX source is maintained separately.
 
 ### Maintenance
 
