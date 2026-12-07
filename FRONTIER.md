@@ -4,6 +4,7 @@ Candidate papers with provisional tags. Maintainers review the primary source be
 
 [About this list](README.md)
 
+- [Systemic Prompt Injection](#systemic-prompt-injection) · 2026-12-07
 - [DriftGuard](#driftguard) · 2026-12-01
 - [Epistemic Guard](#epistemic-guard) · 2026-12-01
 - [Detectable Epistemic Attack Layers](#detectable-epistemic-attack-layers) · 2026-12-01
@@ -12,6 +13,16 @@ Candidate papers with provisional tags. Maintainers review the primary source be
 - [Memory Descendant Repair](#memory-descendant-repair) · 2026-12-01
 - [Ask, Forget, Repair](#ask-forget-repair) · 2026-12-01
 - [ForgetMeNot](#forgetmenot) · 2026-11-30
+
+## Systemic Prompt Injection
+
+[Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies](https://arxiv.org/abs/2612.04847v1)
+
+Tripathi et al. · arXiv 2026 · Added 2026-12-07
+
+Provisional tags: Write · Store | Integrity · Governance.
+
+**Why track it?** It reports memory-poisoning success of 94% in autonomous agent configurations, and finds that memory-write filtering and provenance tracking reduce that rate far more than prompt-level defenses.
 
 ## DriftGuard
 
