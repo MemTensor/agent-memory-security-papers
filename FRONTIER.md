@@ -16,13 +16,13 @@ Candidate papers with provisional tags. Maintainers review the primary source be
 
 ## Systemic Prompt Injection
 
-[Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies](https://arxiv.org/abs/2612.04847v1)
+[Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies](https://doi.org/10.1109/SERA69989.2026.11618608)
 
-Tripathi et al. · arXiv 2026 · Added 2026-12-07
+Tripathi et al. · IEEE/ACIS SERA 2026 ([arXiv](https://arxiv.org/abs/2612.04847v1)) · Added 2026-12-07
 
 Provisional tags: Write · Store | Integrity · Governance.
 
-**Why track it?** It reports memory-poisoning success of 94% in autonomous agent configurations, and finds that memory-write filtering and provenance tracking reduce that rate far more than prompt-level defenses.
+**Why track it?** In a GPT-4 agent with persistent memory, the authors compare write filtering and provenance tracking against prompt engineering and report lower memory-poisoning success with each of the two controls.
 
 ## DriftGuard
 
