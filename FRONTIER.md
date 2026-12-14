@@ -55,9 +55,9 @@ Provisional tags: Write · Store · Forget & Rollback | Integrity · Availabilit
 
 Wang et al. · arXiv 2026 · Added 2026-12-14
 
-Provisional tags: Retrieve · Execute | Confidentiality · Governance.
+Provisional tags: Execute | Confidentiality · Governance.
 
-**Why track it?** Using counterfactual interventions on earlier authorized interactions, it shows that protected historical information can still shape responses to unauthorized principals even when the agent decides correctly, and proposes provenance-guided gating of cached Value contributions.
+**Why track it?** In a shared multi-user context, the authors vary protected history while holding the current request and policy fixed, then test whether gating cached Values reduces disclosure during generation.
 
 ## MemCtrl
 

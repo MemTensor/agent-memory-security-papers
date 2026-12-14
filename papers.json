@@ -3708,9 +3708,8 @@
     "venue": "arXiv",
     "source": "https://arxiv.org/abs/2612.15113v1",
     "pool": "frontier",
-    "category": "security",
+    "category": "adjacent",
     "phases": [
-      "Retrieve",
       "Execute"
     ],
     "objectives": [
@@ -3722,7 +3721,7 @@
     "evidence": "",
     "condition": "",
     "added": "2026-12-14",
-    "note": "Using counterfactual interventions on earlier authorized interactions, it shows that protected historical information can still shape responses to unauthorized principals even when the agent decides correctly, and proposes provenance-guided gating of cached Value contributions."
+    "note": "In a shared multi-user context, the authors vary protected history while holding the current request and policy fixed, then test whether gating cached Values reduces disclosure during generation."
   },
   {
     "id": "arxiv:2612.16892",
