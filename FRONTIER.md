@@ -4,6 +4,11 @@ Candidate papers with provisional tags. Maintainers review the primary source be
 
 [About this list](README.md)
 
+- [Write-Path Reconciliation Leak](#write-path-reconciliation-leak) · 2026-12-14
+- [MemSurgeon](#memsurgeon) · 2026-12-14
+- [Memory After Source Revocation](#memory-after-source-revocation) · 2026-12-14
+- [Authorization Is Not Enforcement](#authorization-is-not-enforcement) · 2026-12-14
+- [MemCtrl](#memctrl) · 2026-12-14
 - [Systemic Prompt Injection](#systemic-prompt-injection) · 2026-12-07
 - [DriftGuard](#driftguard) · 2026-12-01
 - [Epistemic Guard](#epistemic-guard) · 2026-12-01
@@ -13,6 +18,56 @@ Candidate papers with provisional tags. Maintainers review the primary source be
 - [Memory Descendant Repair](#memory-descendant-repair) · 2026-12-01
 - [Ask, Forget, Repair](#ask-forget-repair) · 2026-12-01
 - [ForgetMeNot](#forgetmenot) · 2026-11-30
+
+## Write-Path Reconciliation Leak
+
+[A Write-Path Reconciliation Leak in Shared Agent Memory](https://arxiv.org/abs/2612.12108v1)
+
+Wang and Kadri · arXiv 2026 · Added 2026-12-14
+
+Provisional tags: Write · Share & Propagate | Confidentiality · Governance.
+
+**Why track it?** It shows that, in a shared Mem0 pool with per-user read gating, the extractor LLM on the write path can retrieve another user's record and reflect its value into a record the writer owns, and that owner-scoping the extractor's context closes this leak.
+
+## MemSurgeon
+
+[One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents](https://arxiv.org/abs/2612.13381v1)
+
+Sui et al. · arXiv 2026 · Added 2026-12-14
+
+Provisional tags: Store · Forget & Rollback | Integrity · Availability.
+
+**Why track it?** It repairs poisoned agent memory by tracing the copies, fragments, and derived entries that jointly sustain an attack from a single alarm, then choosing the repair with the least benign loss and validating it on held-out queries.
+
+## Memory After Source Revocation
+
+[LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG](https://arxiv.org/abs/2612.12564v1)
+
+Xu et al. · arXiv 2026 · Added 2026-12-14
+
+Provisional tags: Write · Store · Forget & Rollback | Integrity · Availability.
+
+**Why track it?** It measures how the LLM memory writer's transformation and choice of model change which claims from a source survive that source's withdrawal, and compares cascade invalidation, detector screening, and regeneration as recovery policies.
+
+## Authorization Is Not Enforcement
+
+[Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents](https://arxiv.org/abs/2612.15113v1)
+
+Wang et al. · arXiv 2026 · Added 2026-12-14
+
+Provisional tags: Execute | Confidentiality · Governance.
+
+**Why track it?** In a shared multi-user context, the authors vary protected history while holding the current request and policy fixed, then test whether gating cached Values reduces disclosure during generation.
+
+## MemCtrl
+
+[MemCtrl: Do users have control over their agent's memory?](https://arxiv.org/abs/2612.16892v1)
+
+Tong et al. · arXiv 2026 · Added 2026-12-14
+
+Provisional tags: Write · Retrieve · Forget & Rollback | Confidentiality · Governance.
+
+**Why track it?** It benchmarks whether memory systems and production chatbots honor users' instructions not to store, to forget, or to temporarily withhold information, and reports that none reliably follows all three.
 
 ## Systemic Prompt Injection
 
