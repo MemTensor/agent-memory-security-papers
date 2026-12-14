@@ -3618,5 +3618,137 @@
     "added": "2026-12-07",
     "note": "In a GPT-4 agent with persistent memory, the authors compare write filtering and provenance tracking against prompt engineering and report lower memory-poisoning success with each of the two controls.",
     "arxiv_url": "https://arxiv.org/abs/2612.04847v1"
+  },
+  {
+    "id": "arxiv:2612.12108",
+    "bibkey": "",
+    "name": "Write-Path Reconciliation Leak",
+    "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+    "authors": "Wang and Kadri",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.12108v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-14",
+    "note": "It shows that, in a shared Mem0 pool with per-user read gating, the extractor LLM on the write path can retrieve another user's record and reflect its value into a record the writer owns, and that owner-scoping the extractor's context closes this leak."
+  },
+  {
+    "id": "arxiv:2612.13381",
+    "bibkey": "",
+    "name": "MemSurgeon",
+    "title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
+    "authors": "Sui et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.13381v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Availability"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-14",
+    "note": "It repairs poisoned agent memory by tracing the copies, fragments, and derived entries that jointly sustain an attack from a single alarm, then choosing the repair with the least benign loss and validating it on held-out queries."
+  },
+  {
+    "id": "arxiv:2612.12564",
+    "bibkey": "",
+    "name": "Memory After Source Revocation",
+    "title": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+    "authors": "Xu et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.12564v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Availability"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-14",
+    "note": "It measures how the LLM memory writer's transformation and choice of model change which claims from a source survive that source's withdrawal, and compares cascade invalidation, detector screening, and regeneration as recovery policies."
+  },
+  {
+    "id": "arxiv:2612.15113",
+    "bibkey": "",
+    "name": "Authorization Is Not Enforcement",
+    "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+    "authors": "Wang et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.15113v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-14",
+    "note": "Using counterfactual interventions on earlier authorized interactions, it shows that protected historical information can still shape responses to unauthorized principals even when the agent decides correctly, and proposes provenance-guided gating of cached Value contributions."
+  },
+  {
+    "id": "arxiv:2612.16892",
+    "bibkey": "",
+    "name": "MemCtrl",
+    "title": "MemCtrl: Do users have control over their agent's memory?",
+    "authors": "Tong et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.16892v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-14",
+    "note": "It benchmarks whether memory systems and production chatbots honor users' instructions not to store, to forget, or to temporarily withhold information, and reports that none reliably follows all three."
   }
 ]
