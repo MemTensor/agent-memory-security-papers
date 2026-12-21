@@ -4,6 +4,12 @@ Candidate papers with provisional tags. Maintainers review the primary source be
 
 [About this list](README.md)
 
+- [Losing Track of Sources](#losing-track-of-sources) · 2026-12-21
+- [MUTE](#mute) · 2026-12-21
+- [Uproot](#uproot) · 2026-12-21
+- [SSGM](#ssgm) · 2026-12-21
+- [Asynchronous Agentic Poisoning](#asynchronous-agentic-poisoning) · 2026-12-21
+- [Signed but Stale](#signed-but-stale) · 2026-12-21
 - [Write-Path Reconciliation Leak](#write-path-reconciliation-leak) · 2026-12-14
 - [MemSurgeon](#memsurgeon) · 2026-12-14
 - [Memory After Source Revocation](#memory-after-source-revocation) · 2026-12-14
@@ -18,6 +24,66 @@ Candidate papers with provisional tags. Maintainers review the primary source be
 - [Memory Descendant Repair](#memory-descendant-repair) · 2026-12-01
 - [Ask, Forget, Repair](#ask-forget-repair) · 2026-12-01
 - [ForgetMeNot](#forgetmenot) · 2026-11-30
+
+## Losing Track of Sources
+
+[Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems](https://arxiv.org/abs/2612.28144v1)
+
+Otsuka et al. · arXiv 2026 · Added 2026-12-21
+
+Provisional tags: Write · Store · Forget & Rollback | Integrity · Availability · Governance.
+
+**Why track it?** It measures over-retention and over-redaction after source revocation across Graphiti, Mem0, and Cognee: Graphiti and Mem0 exhibited different revocation errors, while Cognee showed neither within the retrieval scope tested. The systems that err keep which source wrote each item, not which sources support each claim. In a test on Mem0, supplying dataset-defined support sets at write time and pruning them at revocation removes the loss, though a record that fuses claims needing different decisions keeps the revoked claim.
+
+## MUTE
+
+[Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents](https://arxiv.org/abs/2612.25873v1)
+
+Xu et al. · arXiv 2026 · Added 2026-12-21
+
+Provisional tags: Retrieve · Forget & Rollback | Confidentiality · Availability · Governance.
+
+**Why track it?** It formalizes dual-path unlearning mismatch between adapted model parameters and external agent memory, and coordinates provenance-aware retrieval admission with parameter alignment under a shared sanitized-prompt policy.
+
+## Uproot
+
+[Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](https://arxiv.org/abs/2612.21492v1)
+
+Al Farisi and Tan · arXiv 2026 · Added 2026-12-21
+
+Provisional tags: Store · Retrieve · Forget & Rollback | Confidentiality · Availability · Governance.
+
+**Why track it?** It frames fact forgetting in agent memory as cutting all inferential re-derivation routes via black-box reconstructability probing, and audits two knowledge-graph backends where native deletion passes retrieval checks while leaving target data in raw storage.
+
+## SSGM
+
+[SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems](https://arxiv.org/abs/2612.20681v1)
+
+Lam et al. · arXiv 2026 · Added 2026-12-21
+
+Provisional tags: Write · Store · Retrieve · Forget & Rollback | Integrity · Confidentiality · Availability · Governance.
+
+**Why track it?** It proposes a governed persistent-memory framework combining gated writes, scoped reads, contradiction quarantine, and ledger-grounded repair, with an evaluation protocol that separates structured policy enforcement from raw-to-record provenance induction errors.
+
+## Asynchronous Agentic Poisoning
+
+[Asynchronous Agentic Poisoning](https://arxiv.org/abs/2612.06851v1)
+
+Wan et al. · arXiv 2026 · Added 2026-12-21
+
+Provisional tags: Write · Store · Retrieve · Execute | Integrity.
+
+**Why track it?** It introduces a provider-side delayed backdoor in which a released model passes fresh-context safety checks while silently embedding markers into evolving agent memory that trigger unsafe behavior once later retrieved.
+
+## Signed but Stale
+
+[Signed but Stale: Selective-Rollback Attacks on Benign Distributed Agent Teams](https://arxiv.org/abs/2612.19071v1)
+
+Chen et al. · arXiv 2026 · Added 2026-12-21
+
+Provisional tags: Share & Propagate · Execute | Integrity · Governance.
+
+**Why track it?** It studies selective-rollback attacks in distributed agent teams where intermediaries withhold newer signed plans or configurations. A receiver relying only on delivered history cannot prevent every stale action while accepting every current one. FreshCheck addresses this by verifying freshness with the honest state owner before a consequential action.
 
 ## Write-Path Reconciliation Leak
 

@@ -3749,5 +3749,171 @@
     "condition": "",
     "added": "2026-12-14",
     "note": "It benchmarks whether memory systems and production chatbots honor users' instructions not to store, to forget, or to temporarily withhold information, and reports that none reliably follows all three."
+  },
+  {
+    "id": "arxiv:2612.28144",
+    "bibkey": "",
+    "name": "Losing Track of Sources",
+    "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
+    "authors": "Otsuka et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.28144v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-21",
+    "note": "It measures over-retention and over-redaction after source revocation across Graphiti, Mem0, and Cognee: Graphiti and Mem0 exhibited different revocation errors, while Cognee showed neither within the retrieval scope tested. The systems that err keep which source wrote each item, not which sources support each claim. In a test on Mem0, supplying dataset-defined support sets at write time and pruning them at revocation removes the loss, though a record that fuses claims needing different decisions keeps the revoked claim."
+  },
+  {
+    "id": "arxiv:2612.25873",
+    "bibkey": "",
+    "name": "MUTE",
+    "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+    "authors": "Xu et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.25873v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-21",
+    "note": "It formalizes dual-path unlearning mismatch between adapted model parameters and external agent memory, and coordinates provenance-aware retrieval admission with parameter alignment under a shared sanitized-prompt policy."
+  },
+  {
+    "id": "arxiv:2612.21492",
+    "bibkey": "",
+    "name": "Uproot",
+    "title": "Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory",
+    "authors": "Al Farisi and Tan",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.21492v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Retrieve",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-21",
+    "note": "It frames fact forgetting in agent memory as cutting all inferential re-derivation routes via black-box reconstructability probing, and audits two knowledge-graph backends where native deletion passes retrieval checks while leaving target data in raw storage."
+  },
+  {
+    "id": "arxiv:2612.20681",
+    "bibkey": "",
+    "name": "SSGM",
+    "title": "SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems",
+    "authors": "Lam et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.20681v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Retrieve",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Confidentiality",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-21",
+    "note": "It proposes a governed persistent-memory framework combining gated writes, scoped reads, contradiction quarantine, and ledger-grounded repair, with an evaluation protocol that separates structured policy enforcement from raw-to-record provenance induction errors."
+  },
+  {
+    "id": "arxiv:2612.06851",
+    "bibkey": "",
+    "name": "Asynchronous Agentic Poisoning",
+    "title": "Asynchronous Agentic Poisoning",
+    "authors": "Wan et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.06851v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-21",
+    "note": "It introduces a provider-side delayed backdoor in which a released model passes fresh-context safety checks while silently embedding markers into evolving agent memory that trigger unsafe behavior once later retrieved."
+  },
+  {
+    "id": "arxiv:2612.19071",
+    "bibkey": "",
+    "name": "Signed but Stale",
+    "title": "Signed but Stale: Selective-Rollback Attacks on Benign Distributed Agent Teams",
+    "authors": "Chen et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.19071v1",
+    "pool": "frontier",
+    "category": "adjacent",
+    "phases": [
+      "Share & Propagate",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-21",
+    "note": "It studies selective-rollback attacks in distributed agent teams where intermediaries withhold newer signed plans or configurations. A receiver relying only on delivered history cannot prevent every stale action while accepting every current one. FreshCheck addresses this by verifying freshness with the honest state owner before a consequential action."
   }
 ]
