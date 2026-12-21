@@ -33,7 +33,7 @@ Otsuka et al. · arXiv 2026 · Added 2026-12-21
 
 Provisional tags: Write · Store · Forget & Rollback | Integrity · Availability · Governance.
 
-**Why track it?** It measures over-retention and over-redaction after source revocation across Graphiti, Mem0, and Cognee, tracing both errors to consolidation that discards source-support sets and testing write-time support-set tracking with pruning on Mem0.
+**Why track it?** It measures over-retention and over-redaction after source revocation across Graphiti, Mem0, and Cognee: Graphiti and Mem0 exhibited different revocation errors, while Cognee showed neither within the retrieval scope tested. The systems that err keep which source wrote each item, not which sources support each claim. In a test on Mem0, supplying dataset-defined support sets at write time and pruning them at revocation removes the loss, though a record that fuses claims needing different decisions keeps the revoked claim.
 
 ## MUTE
 
@@ -83,7 +83,7 @@ Chen et al. · arXiv 2026 · Added 2026-12-21
 
 Provisional tags: Share & Propagate · Execute | Integrity · Governance.
 
-**Why track it?** It studies selective-rollback attacks in distributed agent teams where intermediaries withhold newer signed plans or configurations, proving that history-only checks cannot prevent all stale actions and proposing FreshCheck to verify freshness with the state owner before acting.
+**Why track it?** It studies selective-rollback attacks in distributed agent teams where intermediaries withhold newer signed plans or configurations. A receiver relying only on delivered history cannot prevent every stale action while accepting every current one. FreshCheck addresses this by verifying freshness with the honest state owner before a consequential action.
 
 ## Write-Path Reconciliation Leak
 
