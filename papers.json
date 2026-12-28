@@ -3915,5 +3915,274 @@
     "condition": "",
     "added": "2026-12-21",
     "note": "It studies selective-rollback attacks in distributed agent teams where intermediaries withhold newer signed plans or configurations. A receiver relying only on delivered history cannot prevent every stale action while accepting every current one. FreshCheck addresses this by verifying freshness with the honest state owner before a consequential action."
+  },
+  {
+    "id": "arxiv:2612.40465",
+    "bibkey": "",
+    "name": "Auth2State",
+    "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+    "authors": "Chen",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.40465v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Retrieve",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-28",
+    "note": "It benchmarks evolving personalized privacy authorizations in agent memory across explicit decisions, API replay, and default Mem0 ingestion, showing write-path compliance gaps and expired memories escaping deletion while remaining readable by ID."
+  },
+  {
+    "id": "arxiv:2612.41075",
+    "bibkey": "",
+    "name": "Remnant",
+    "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+    "authors": "Chen and Chen",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.41075v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Retrieve",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-28",
+    "note": "It introduces a controlled deletion audit that splits post-deletion recovery into copy, lineage, and inferential residue, showing that complete dependency cascades eliminate copy and lineage residue yet leave inferential recovery high when a retained item independently supports the deleted fact."
+  },
+  {
+    "id": "arxiv:2612.40629",
+    "bibkey": "",
+    "name": "ATLAS-Scope",
+    "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+    "authors": "Liu et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.40629v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Store",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-28",
+    "note": "It defines authorization amplification across memory derivations such as summarization and merging, and introduces an authorization control plane that compiles authenticated delegations into argument-level receipts to guard tool calls under AgentPoison, MINJA, and FragFuse."
+  },
+  {
+    "id": "arxiv:2612.39085",
+    "bibkey": "",
+    "name": "Privacy Cost of Forgetting",
+    "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+    "authors": "Santos-Grueiro",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.39085v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Execute",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-28",
+    "note": "It provides a formal and empirical counterexample showing that exact memory deletion can leak more acceptable user options to a service linking repeated choices than keeping memory, while retaining a user-independent secret seed avoids this extra leakage."
+  },
+  {
+    "id": "arxiv:2612.31089",
+    "bibkey": "",
+    "name": "ProvMem",
+    "title": "ProvMem: An Authority-to-Commit Monitor for Persistent-Memory LLM Agents",
+    "authors": "Zheng et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.31089v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-28",
+    "note": "It presents an application-layer monitor for persistent-memory agents that verifies current evidence or provenance closure and issuer-key grants before committing durable actions, requiring fresh version-bound confirmation for material proposal changes."
+  },
+  {
+    "id": "arxiv:2612.33038",
+    "bibkey": "",
+    "name": "AgentForgetBench",
+    "title": "AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory",
+    "authors": "Lyu and Wang",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.33038v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Store",
+      "Forget & Rollback"
+    ],
+    "objectives": [
+      "Integrity",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-28",
+    "note": "It isolates deletion granularity (object, event, association) from forgetting policy across natural streams, synthetic worlds, and deployed stores (Graphiti, MemMachine, Mem0), showing that granularity shifts target removal and collateral loss more than policy choice."
+  },
+  {
+    "id": "arxiv:2612.29983",
+    "bibkey": "",
+    "name": "Verified Joint Inquiry",
+    "title": "Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos",
+    "authors": "Shi et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.29983v2",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Retrieve",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Confidentiality",
+      "Availability",
+      "Governance"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-28",
+    "note": "It pools multi-user organizational replies in a shared receipt memory and uses a fail-closed relational router with declared-demand-equivalence certificates to derive per-user working memory, cutting cross-user exposure while characterizing the residual disclosure tradeoff."
+  },
+  {
+    "id": "arxiv:2612.30670",
+    "bibkey": "",
+    "name": "OPCR",
+    "title": "Learning to Resist Poisoned Memories: An Empirical Analysis",
+    "authors": "Wei et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.30670v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity",
+      "Availability"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-28",
+    "note": "It shifts memory-poisoning defense from pre-retrieval filtering to execution-time policy alignment via on-policy counterfactual reflection, training the agent to resist poisoned retrieved memories under AgentPoison and MINJA without an external inference-time classifier."
+  },
+  {
+    "id": "arxiv:2612.36803",
+    "bibkey": "",
+    "name": "InsightLeak",
+    "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+    "authors": "Sun et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.36803v1",
+    "pool": "frontier",
+    "category": "security",
+    "phases": [
+      "Write",
+      "Share & Propagate"
+    ],
+    "objectives": [
+      "Confidentiality"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-28",
+    "note": "It measures private-task leakage when agents distill reasoning traces into a shared experience library, showing that source anchors enable direct attribution despite low n-gram overlap and that recognizable solution structure still leaks tasks after anchor filtering."
+  },
+  {
+    "id": "arxiv:2612.41397",
+    "bibkey": "",
+    "name": "CrossCraft",
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "authors": "Deng et al.",
+    "year": "2026",
+    "venue": "arXiv",
+    "source": "https://arxiv.org/abs/2612.41397v1",
+    "pool": "frontier",
+    "category": "adjacent",
+    "phases": [
+      "Write",
+      "Retrieve",
+      "Execute"
+    ],
+    "objectives": [
+      "Integrity"
+    ],
+    "survey": [],
+    "locator": "",
+    "evidence": "",
+    "condition": "",
+    "added": "2026-12-28",
+    "note": "It demonstrates cross-carrier composition attacks across skills, memory, and MCP tools where two modified components each evade single-carrier detectors yet combine during a task to violate a security boundary."
   }
 ]

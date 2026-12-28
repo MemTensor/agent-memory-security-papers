@@ -4,6 +4,16 @@ Candidate papers with provisional tags. Maintainers review the primary source be
 
 [About this list](README.md)
 
+- [Auth2State](#auth2state) · 2026-12-28
+- [Remnant](#remnant) · 2026-12-28
+- [ATLAS-Scope](#atlas-scope) · 2026-12-28
+- [Privacy Cost of Forgetting](#privacy-cost-of-forgetting) · 2026-12-28
+- [ProvMem](#provmem) · 2026-12-28
+- [AgentForgetBench](#agentforgetbench) · 2026-12-28
+- [Verified Joint Inquiry](#verified-joint-inquiry) · 2026-12-28
+- [OPCR](#opcr) · 2026-12-28
+- [InsightLeak](#insightleak) · 2026-12-28
+- [CrossCraft](#crosscraft) · 2026-12-28
 - [Losing Track of Sources](#losing-track-of-sources) · 2026-12-21
 - [MUTE](#mute) · 2026-12-21
 - [Uproot](#uproot) · 2026-12-21
@@ -24,6 +34,106 @@ Candidate papers with provisional tags. Maintainers review the primary source be
 - [Memory Descendant Repair](#memory-descendant-repair) · 2026-12-01
 - [Ask, Forget, Repair](#ask-forget-repair) · 2026-12-01
 - [ForgetMeNot](#forgetmenot) · 2026-11-30
+
+## Auth2State
+
+[Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory](https://arxiv.org/abs/2612.40465v1)
+
+Chen · arXiv 2026 · Added 2026-12-28
+
+Provisional tags: Write · Store · Retrieve · Forget & Rollback | Confidentiality · Availability · Governance.
+
+**Why track it?** It benchmarks evolving personalized privacy authorizations in agent memory across explicit decisions, API replay, and default Mem0 ingestion, showing write-path compliance gaps and expired memories escaping deletion while remaining readable by ID.
+
+## Remnant
+
+[Decomposing the Residue of Deletion Requests in Agent Memory](https://arxiv.org/abs/2612.41075v1)
+
+Chen and Chen · arXiv 2026 · Added 2026-12-28
+
+Provisional tags: Store · Retrieve · Forget & Rollback | Confidentiality · Governance.
+
+**Why track it?** It introduces a controlled deletion audit that splits post-deletion recovery into copy, lineage, and inferential residue, showing that complete dependency cascades eliminate copy and lineage residue yet leave inferential recovery high when a retained item independently supports the deleted fact.
+
+## ATLAS-Scope
+
+[Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](https://arxiv.org/abs/2612.40629v1)
+
+Liu et al. · arXiv 2026 · Added 2026-12-28
+
+Provisional tags: Write · Store · Execute | Integrity · Governance.
+
+**Why track it?** It defines authorization amplification across memory derivations such as summarization and merging, and introduces an authorization control plane that compiles authenticated delegations into argument-level receipts to guard tool calls under AgentPoison, MINJA, and FragFuse.
+
+## Privacy Cost of Forgetting
+
+[Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](https://arxiv.org/abs/2612.39085v1)
+
+Santos-Grueiro · arXiv 2026 · Added 2026-12-28
+
+Provisional tags: Store · Execute · Forget & Rollback | Confidentiality · Governance.
+
+**Why track it?** It provides a formal and empirical counterexample showing that exact memory deletion can leak more acceptable user options to a service linking repeated choices than keeping memory, while retaining a user-independent secret seed avoids this extra leakage.
+
+## ProvMem
+
+[ProvMem: An Authority-to-Commit Monitor for Persistent-Memory LLM Agents](https://arxiv.org/abs/2612.31089v1)
+
+Zheng et al. · arXiv 2026 · Added 2026-12-28
+
+Provisional tags: Store · Retrieve · Execute | Integrity · Governance.
+
+**Why track it?** It presents an application-layer monitor for persistent-memory agents that verifies current evidence or provenance closure and issuer-key grants before committing durable actions, requiring fresh version-bound confirmation for material proposal changes.
+
+## AgentForgetBench
+
+[AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory](https://arxiv.org/abs/2612.33038v1)
+
+Lyu and Wang · arXiv 2026 · Added 2026-12-28
+
+Provisional tags: Store · Forget & Rollback | Integrity · Availability · Governance.
+
+**Why track it?** It isolates deletion granularity (object, event, association) from forgetting policy across natural streams, synthetic worlds, and deployed stores (Graphiti, MemMachine, Mem0), showing that granularity shifts target removal and collateral loss more than policy choice.
+
+## Verified Joint Inquiry
+
+[Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos](https://arxiv.org/abs/2612.29983v2)
+
+Shi et al. · arXiv 2026 · Added 2026-12-28
+
+Provisional tags: Write · Retrieve · Share & Propagate | Confidentiality · Availability · Governance.
+
+**Why track it?** It pools multi-user organizational replies in a shared receipt memory and uses a fail-closed relational router with declared-demand-equivalence certificates to derive per-user working memory, cutting cross-user exposure while characterizing the residual disclosure tradeoff.
+
+## OPCR
+
+[Learning to Resist Poisoned Memories: An Empirical Analysis](https://arxiv.org/abs/2612.30670v1)
+
+Wei et al. · arXiv 2026 · Added 2026-12-28
+
+Provisional tags: Retrieve · Execute | Integrity · Availability.
+
+**Why track it?** It shifts memory-poisoning defense from pre-retrieval filtering to execution-time policy alignment via on-policy counterfactual reflection, training the agent to resist poisoned retrieved memories under AgentPoison and MINJA without an external inference-time classifier.
+
+## InsightLeak
+
+[InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation](https://arxiv.org/abs/2612.36803v1)
+
+Sun et al. · arXiv 2026 · Added 2026-12-28
+
+Provisional tags: Write · Share & Propagate | Confidentiality.
+
+**Why track it?** It measures private-task leakage when agents distill reasoning traces into a shared experience library, showing that source anchors enable direct attribution despite low n-gram overlap and that recognizable solution structure still leaks tasks after anchor filtering.
+
+## CrossCraft
+
+[Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397v1)
+
+Deng et al. · arXiv 2026 · Added 2026-12-28
+
+Provisional tags: Write · Retrieve · Execute | Integrity.
+
+**Why track it?** It demonstrates cross-carrier composition attacks across skills, memory, and MCP tools where two modified components each evade single-carrier detectors yet combine during a task to violate a security boundary.
 
 ## Losing Track of Sources
 
