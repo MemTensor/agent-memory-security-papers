@@ -73,7 +73,7 @@ Santos-Grueiro · arXiv 2026 · Added 2026-12-28
 
 Provisional tags: Store · Execute · Forget & Rollback | Confidentiality · Governance.
 
-**Why track it?** It provides a formal and empirical counterexample showing that exact memory deletion can leak more acceptable user options to a service linking repeated choices than keeping memory, while retaining a user-independent secret seed avoids this extra leakage.
+**Why track it?** It provides a formal and empirical counterexample showing that exact memory deletion can leak more acceptable user options to a service linking repeated choices than keeping memory; when sessions repeat the same task, a tool that uses a retained user-independent secret seed to key its choices avoids this extra leakage, and retention alone gives no general guarantee.
 
 ## ProvMem
 
@@ -93,7 +93,7 @@ Lyu and Wang · arXiv 2026 · Added 2026-12-28
 
 Provisional tags: Store · Forget & Rollback | Integrity · Availability · Governance.
 
-**Why track it?** It isolates deletion granularity (object, event, association) from forgetting policy across natural streams, synthetic worlds, and deployed stores (Graphiti, MemMachine, Mem0), showing that granularity shifts target removal and collateral loss more than policy choice.
+**Why track it?** It isolates deletion granularity (object, event, association) from forgetting policy across natural streams, synthetic worlds, and deployed stores (Graphiti, MemMachine, Mem0); across the four policies compared in synthetic worlds, granularity shifts target removal and collateral loss more than policy choice, while the natural streams and store audits answer separate questions.
 
 ## Verified Joint Inquiry
 
@@ -103,7 +103,7 @@ Shi et al. · arXiv 2026 · Added 2026-12-28
 
 Provisional tags: Write · Retrieve · Share & Propagate | Confidentiality · Availability · Governance.
 
-**Why track it?** It pools multi-user organizational replies in a shared receipt memory and uses a fail-closed relational router with declared-demand-equivalence certificates to derive per-user working memory, cutting cross-user exposure while characterizing the residual disclosure tradeoff.
+**Why track it?** It pools multi-user organizational replies in a shared receipt memory and uses a fail-closed relational router with declared-demand-equivalence certificates to derive per-user task-scoped working memory; the evaluation routes pooled replies within a task batch, and verified routing reduces exposure versus raw forwarding on identical receipts, while narrower individual acquisition can expose less.
 
 ## OPCR
 
@@ -113,7 +113,7 @@ Wei et al. · arXiv 2026 · Added 2026-12-28
 
 Provisional tags: Retrieve · Execute | Integrity · Availability.
 
-**Why track it?** It shifts memory-poisoning defense from pre-retrieval filtering to execution-time policy alignment via on-policy counterfactual reflection, training the agent to resist poisoned retrieved memories under AgentPoison and MINJA without an external inference-time classifier.
+**Why track it?** It shifts memory-poisoning defense from screening retrieved memories before use to aligning how the acting policy uses them, with on-policy counterfactual reflection applied only at training time so the agent learns to resist poisoned retrieved memories under AgentPoison and MINJA without an external inference-time classifier.
 
 ## InsightLeak
 
@@ -123,7 +123,7 @@ Sun et al. · arXiv 2026 · Added 2026-12-28
 
 Provisional tags: Write · Share & Propagate | Confidentiality.
 
-**Why track it?** It measures private-task leakage when agents distill reasoning traces into a shared experience library, showing that source anchors enable direct attribution despite low n-gram overlap and that recognizable solution structure still leaks tasks after anchor filtering.
+**Why track it?** It measures private-task leakage when agents distill reasoning traces into a shared experience library, showing that source anchors enable direct attribution despite low n-gram overlap; after anchor filtering, an informed attacker with a candidate catalog containing the source, and with knowledge of the model family and client prompts, can still attribute uploads by matching their solution structure against solutions generated for each candidate.
 
 ## CrossCraft
 
